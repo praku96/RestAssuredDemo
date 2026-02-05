@@ -1,0 +1,10 @@
+endpoints\userEndPoints.class
+testcase\UserTest2.class
+utilites\ReadExcelFile.class
+endpoints\userEndPoints2.class
+payload\user.class
+testcase\UserTestDD.class
+utilites\DataProviders.class
+utilites\ExtentListenerClass.class
+endpoints\Routes.class
+testcase\UserTest.class
